@@ -1,6 +1,5 @@
 # Cats-vs-Dogs-VGG16-Transfer-Learning
 
-# 🐱🐶 Cat vs Dog Image Classification using VGG16 Transfer Learning
 
 ## Project Overview
 
